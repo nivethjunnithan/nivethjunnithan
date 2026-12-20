@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
+<title id="title">Niveth’s workbench</title><desc id="desc">A dark blueprint connecting software interfaces to computer vision in the field.</desc>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#111b2b"/><stop offset="1" stop-color="#101a22"/></linearGradient>
+ <linearGradient id="signal"><stop stop-color="#b9c9ff"/><stop offset="1" stop-color="#aff0d7"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#90a5bb" opacity=".14"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="1038" height="298" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1040" height="300" fill="url(#bg)"/>
+ <rect width="1040" height="300" fill="url(#grid)"/>
+ <path d="M710 300c59-68 165-51 240-93 37-21 45-45 90-52M744 300c53-47 147-34 210-67 42-22 52-45 86-47M782 300c76-32 119-13 175-40 36-17 55-42 83-42M846 300c42-12 77-11 110-23 42-14 62-27 84-26" fill="none" stroke="#aff0d7" opacity=".20" stroke-width="2"/>
+ <g fill="#eaf1fa" font-family="DejaVu Sans, Arial, sans-serif">
+  <text x="54" y="65" font-size="16" letter-spacing="3.5" fill="#aff0d7">NIVETH J UNNITHAN</text>
+  <text x="52" y="134" font-size="48" font-weight="700">Code to field</text>
+  <text x="55" y="180" font-size="20" fill="#c6d3e2">Full-stack software &amp; applied computer vision</text>
+  <text x="55" y="249" font-size="15" letter-spacing="2" fill="#afbfd4">FREISING, BAVARIA</text>
+ </g>
+ <g fill="none" stroke-width="2">
+  <rect x="595" y="79" width="153" height="110" rx="14" fill="#172236" stroke="#b9c9ff"/>
+  <path d="M595 104h153m-68 26h34m-34 14h26m-26 14h34" stroke="#b9c9ff" opacity=".6"/>
+  <path d="m629 133-9 10 9 10m18-20 9 10-9 10m-3-24-11 29" stroke="#b9c9ff" stroke-linecap="round"/>
+  <path d="M748 134h66" stroke="url(#signal)" stroke-dasharray="4 5"/>
+  <circle cx="780" cy="134" r="4" fill="#c5e0ee" stroke="#101a22"/>
+  <rect x="814" y="79" width="153" height="110" rx="14" fill="#142a2a" stroke="#aff0d7"/>
+  <path d="M844 121v-12h14m62 0h14v12m0 32v12h-14m-62 0h-14v-12" stroke="#aff0d7" stroke-linecap="round"/>
+  <path d="m858 151 12-21 15 1 11-11 13 13 13 2-1 16-11 5-24-1-12 6-16-5z" fill="#aff0d7" fill-opacity=".29" stroke="#aff0d7"/>
+ </g>
+ <g fill="#c6d3e2" font-family="DejaVu Sans Mono, monospace" font-size="15" letter-spacing="2" text-anchor="middle">
+  <text x="672" y="224">SOFTWARE</text><text x="891" y="224">FIELD VISION</text>
+ </g>
+</g>
+<rect x="1" y="1" width="1038" height="298" rx="26" fill="none" stroke="#475971" stroke-width="2"/>
+</svg>
