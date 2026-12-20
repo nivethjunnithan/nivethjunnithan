@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="141" height="38" viewBox="0 0 141 38">
-<title>Email</title><rect x=".5" y=".5" rx="8" width="140" height="37" fill="#182c25" stroke="#518472"/>
-<g fill="none" stroke="#b5f2d9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="17.5" y="12.5" width="17" height="12" rx="2"/><path d="m18 14 8 6 8-6"/></g>
-<text x="44" y="24" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ddf8eb">Email</text>
+<title>Email</title><rect x="0" y="0" rx="8" width="141" height="38" fill="#222831"/>
+<g fill="none" stroke="#d7dee8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 24.5V14.6l3.6 2.8v7.1" stroke="#4285F4" stroke-width="2.2"/><path d="M30.9 24.5v-7.1l3.6-2.8v9.9" stroke="#34A853" stroke-width="2.2"/><path d="M18 14l8 6 8-6" stroke="#EA4335" stroke-width="2.4"/><path d="M33 14.8l1-0.8" stroke="#FBBC04" stroke-width="2.4"/></g>
+<text x="44" y="24" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#f3f5f7">Email</text>
 </svg>

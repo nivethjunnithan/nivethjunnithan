@@ -2,67 +2,81 @@
 
 ![Code to field: full-stack software and applied computer vision](assets/profile-workbench.svg)
 
-## About me
+I build for the browser and teach cameras what to notice in the field. Away from the screen, give me a dog-eared book, a poem worth reading twice, music on repeat, and ninety minutes of FC Barcelona.
 
-| | |
-| :-- | :-- |
-| **Work** | Full-stack software engineering. At Tata Consultancy Services I built web interfaces and APIs for U.S. Bank SinglePoint. |
-| **Study** | M.Sc. Digital Farming at Hochschule Weihenstephan-Triesdorf in Freising, Germany. |
-| **Focus** | Applying Python and computer vision to agriculture; open to collaborating on software and research projects. |
-| **Away from the keyboard** | Books, poetry, music, and FC Barcelona. |
-
-## Find me
-
-| Link | What’s there |
-| :-- | :-- |
-| [![Live portfolio](assets/profile-icons/portfolio.svg)](https://nivethjunnithan.github.io/) | Projects, experience, maps, and resume |
-| [![LinkedIn profile](assets/profile-icons/linkedin.svg)](https://www.linkedin.com/in/nivethjunnithan/) | Professional background and networking |
-| [![Email Niveth](assets/profile-icons/email.svg)](mailto:nivethunnithan@gmail.com) | Project ideas and collaborations |
-| [![Instagram profile](assets/profile-icons/instagram.svg)](https://instagram.com/_niveth.j.unnithan_) | Photos and life outside work |
-| [![X / Twitter profile](assets/profile-icons/x.svg)](https://twitter.com/nivethjunnithan) | Tech and general interests |
+<p>
+<a href="https://nivethjunnithan.github.io/"><img src="assets/profile-icons/portfolio.svg" alt="Live portfolio" width="132" /></a>
+<a href="https://www.linkedin.com/in/nivethjunnithan/"><img src="assets/profile-icons/linkedin.svg" alt="LinkedIn profile" width="132" /></a>
+<a href="mailto:nivethunnithan@gmail.com"><img src="assets/profile-icons/email.svg" alt="Email Niveth" width="132" /></a>
+<a href="https://instagram.com/_niveth.j.unnithan_"><img src="assets/profile-icons/instagram.svg" alt="Instagram profile" width="132" /></a>
+<a href="https://twitter.com/nivethjunnithan"><img src="assets/profile-icons/x.svg" alt="X / Twitter profile" width="132" /></a>
+</p>
 
 ## Projects
 
-| Project | What I built | Code |
-| :-- | :-- | :-- |
-| **Cattle Vision** | YOLO11 detection and SAM 2 segmentation for cows and calves in barn footage. | [![Cattle Vision source code](assets/profile-icons/repo.svg)](https://github.com/nivethjunnithan/cattle-vision-finetuning) |
-| **Plant Doctor** | Leaf disease classification with Python, OpenCV, and Keras in a Flask app. | [![Plant Doctor source code](assets/profile-icons/repo.svg)](https://github.com/nivethjunnithan/Plant-Doctor) |
-| **Nexo** | A browser trip planner for day-by-day itineraries, weather, and maps. | [![Nexo source code](assets/profile-icons/repo.svg)](https://github.com/nivethjunnithan/nexo-prototype) |
-| **Vanilla JS Playground** | Small games and browser apps without a framework. | [![Vanilla JS Playground source code](assets/profile-icons/repo.svg)](https://github.com/nivethjunnithan/Javascript-Applications) |
+### Cattle Vision
+YOLO11 detection and SAM 2 segmentation for cows and calves in barn footage.
+
+<a href="https://github.com/nivethjunnithan/cattle-vision-finetuning"><img src="assets/profile-icons/repo.svg" alt="Cattle Vision source code" width="92" /></a>
+
+### Plant Doctor
+Leaf disease classification with Python, OpenCV, and Keras in a Flask app.
+
+<a href="https://github.com/nivethjunnithan/Plant-Doctor"><img src="assets/profile-icons/repo.svg" alt="Plant Doctor source code" width="92" /></a>
+
+### Nexo
+A browser trip planner for day-by-day itineraries, weather, and maps.
+
+<a href="https://github.com/nivethjunnithan/nexo-prototype"><img src="assets/profile-icons/repo.svg" alt="Nexo source code" width="92" /></a>
+
+### Vanilla JS Playground
+Small games and browser apps without a framework.
+
+<a href="https://github.com/nivethjunnithan/Javascript-Applications"><img src="assets/profile-icons/repo.svg" alt="Vanilla JS Playground source code" width="92" /></a>
 
 ## Field notebook · Cattle Vision
 
-| Stage | What happens |
-| :-- | :-- |
-| **Label** | Annotate barn-camera frames for the cow and calf classes in Label Studio. |
-| **Detect** | Fine-tune YOLO11 to locate each animal with a bounding box. |
-| **Segment** | Use SAM 2 to trace each animal and produce a pixel-level mask. |
-| **Explore** | [![Cow and calf detection and segmentation source code](assets/profile-icons/repo.svg)](https://github.com/nivethjunnithan/cow-calf-detection-segmentation) |
+**Label → Detect → Segment**  
+I label barn-camera frames in Label Studio, fine-tune YOLO11 to find cows and calves, and use SAM 2 to trace each animal in pixels.
+
+<a href="https://github.com/nivethjunnithan/cow-calf-detection-segmentation"><img src="assets/profile-icons/repo.svg" alt="Cow and calf detection and segmentation source code" width="92" /></a>
 
 ## Technologies and tools
 
-| Area | Toolkit |
-| :-- | :-- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-263b32?style=flat-square&logo=react&logoColor=b5f2d9) ![Redux](https://img.shields.io/badge/Redux-263b32?style=flat-square&logo=redux&logoColor=b5f2d9) ![JavaScript](https://img.shields.io/badge/JavaScript-263b32?style=flat-square&logo=javascript&logoColor=b5f2d9) ![HTML5](https://img.shields.io/badge/HTML5-263b32?style=flat-square&logo=html5&logoColor=b5f2d9) ![CSS3](https://img.shields.io/badge/CSS3-263b32?style=flat-square&logo=css&logoColor=b5f2d9) ![Bootstrap](https://img.shields.io/badge/Bootstrap-263b32?style=flat-square&logo=bootstrap&logoColor=b5f2d9) |
-| **Backend & databases** | ![Java](https://img.shields.io/badge/Java-263b32?style=flat-square&logo=openjdk&logoColor=b5f2d9) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-263b32?style=flat-square&logo=springboot&logoColor=b5f2d9) ![Node.js](https://img.shields.io/badge/Node.js-263b32?style=flat-square&logo=nodedotjs&logoColor=b5f2d9) ![MySQL](https://img.shields.io/badge/MySQL-263b32?style=flat-square&logo=mysql&logoColor=b5f2d9) |
-| **Python & data** | ![Python](https://img.shields.io/badge/Python-263b32?style=flat-square&logo=python&logoColor=b5f2d9) ![NumPy](https://img.shields.io/badge/NumPy-263b32?style=flat-square&logo=numpy&logoColor=b5f2d9) ![Pandas](https://img.shields.io/badge/Pandas-263b32?style=flat-square&logo=pandas&logoColor=b5f2d9) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-263b32?style=flat-square&logo=jupyter&logoColor=b5f2d9) ![Anaconda](https://img.shields.io/badge/Anaconda-263b32?style=flat-square&logo=anaconda&logoColor=b5f2d9) |
-| **Computer vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-263b32?style=flat-square&logo=opencv&logoColor=b5f2d9) ![Keras](https://img.shields.io/badge/Keras-263b32?style=flat-square&logo=keras&logoColor=b5f2d9) ![TensorFlow](https://img.shields.io/badge/TensorFlow-263b32?style=flat-square&logo=tensorflow&logoColor=b5f2d9) ![PyTorch](https://img.shields.io/badge/PyTorch-263b32?style=flat-square&logo=pytorch&logoColor=b5f2d9) ![YOLO11](https://img.shields.io/badge/YOLO11-263b32?style=flat-square&logo=ultralytics&logoColor=b5f2d9) ![SAM 2](https://img.shields.io/badge/SAM%202-263b32?style=flat-square&logo=meta&logoColor=b5f2d9) ![Label Studio](https://img.shields.io/badge/Label%20Studio-263b32?style=flat-square) |
-| **Development & testing** | ![GitHub](https://img.shields.io/badge/GitHub-263b32?style=flat-square&logo=github&logoColor=b5f2d9) ![Jenkins](https://img.shields.io/badge/Jenkins-263b32?style=flat-square&logo=jenkins&logoColor=b5f2d9) ![Postman](https://img.shields.io/badge/Postman-263b32?style=flat-square&logo=postman&logoColor=b5f2d9) ![Playwright](https://img.shields.io/badge/Playwright-263b32?style=flat-square) ![axe](https://img.shields.io/badge/axe-263b32?style=flat-square) ![Karate](https://img.shields.io/badge/Karate-263b32?style=flat-square) ![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-263b32?style=flat-square&logo=eclipseide&logoColor=b5f2d9) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-263b32?style=flat-square) |
+**Frontend**  
+![React](https://img.shields.io/badge/React-222831?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-222831?style=flat-square&logo=redux&logoColor=A084EF) ![JavaScript](https://img.shields.io/badge/JavaScript-222831?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-222831?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-222831?style=flat-square&logo=css&logoColor=663399) ![Bootstrap](https://img.shields.io/badge/Bootstrap-222831?style=flat-square&logo=bootstrap&logoColor=7952B3)
+
+**Backend & databases**  
+![Java](https://img.shields.io/badge/Java-222831?style=flat-square&logo=openjdk&logoColor=F89820) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-222831?style=flat-square&logo=springboot&logoColor=6DB33F) ![Node.js](https://img.shields.io/badge/Node.js-222831?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![MySQL](https://img.shields.io/badge/MySQL-222831?style=flat-square&logo=mysql&logoColor=58A6BA)
+
+**Python & data**  
+![Python](https://img.shields.io/badge/Python-222831?style=flat-square&logo=python&logoColor=4B8BBE) ![NumPy](https://img.shields.io/badge/NumPy-222831?style=flat-square&logo=numpy&logoColor=4DABCF) ![Pandas](https://img.shields.io/badge/Pandas-222831?style=flat-square&logo=pandas&logoColor=D3C5F8) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-222831?style=flat-square&logo=jupyter&logoColor=F37626) ![Anaconda](https://img.shields.io/badge/Anaconda-222831?style=flat-square&logo=anaconda&logoColor=44A833)
+
+**Computer vision**  
+![OpenCV](https://img.shields.io/badge/OpenCV-222831?style=flat-square&logo=opencv&logoColor=5C7BF5) ![Keras](https://img.shields.io/badge/Keras-222831?style=flat-square&logo=keras&logoColor=D00000) ![TensorFlow](https://img.shields.io/badge/TensorFlow-222831?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![PyTorch](https://img.shields.io/badge/PyTorch-222831?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![YOLO11](https://img.shields.io/badge/YOLO11-222831?style=flat-square&logo=ultralytics&logoColor=7963FF) ![SAM 2](https://img.shields.io/badge/SAM%202-222831?style=flat-square&logo=meta&logoColor=0866FF) ![Label Studio](https://img.shields.io/badge/Label%20Studio-222831?style=flat-square)
+
+**Development & testing**  
+![GitHub](https://img.shields.io/badge/GitHub-222831?style=flat-square&logo=github&logoColor=FFFFFF) ![Jenkins](https://img.shields.io/badge/Jenkins-222831?style=flat-square&logo=jenkins&logoColor=D24939) ![Postman](https://img.shields.io/badge/Postman-222831?style=flat-square&logo=postman&logoColor=FF6C37) ![Playwright](https://img.shields.io/badge/Playwright-222831?style=flat-square) ![axe](https://img.shields.io/badge/axe-222831?style=flat-square) ![Karate](https://img.shields.io/badge/Karate-222831?style=flat-square) ![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-222831?style=flat-square&logo=eclipseide&logoColor=BFA2EE) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-222831?style=flat-square)
 
 ## GitHub activity
 
-| Overview | Languages |
-| :-- | :-- |
-| <img src="https://github-stats-extended.vercel.app/api?username=nivethjunnithan&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa" width="410" alt="GitHub stats for nivethjunnithan" /> | <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nivethjunnithan&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=android_kernel_xiaomi_msm8953,coursera-university-of-washington&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa" width="325" alt="Most-used languages across public repositories" /> |
+<p>
+<img src="https://github-stats-extended.vercel.app/api?username=nivethjunnithan&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa" width="390" alt="GitHub stats for nivethjunnithan" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nivethjunnithan&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=android_kernel_xiaomi_msm8953,coursera-university-of-washington&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa" width="325" alt="Most-used languages across public repositories" />
+</p>
 
-| Contribution calendar | Contribution streak |
-| :-- | :-- |
-| <img src="https://ghchart.rshah.org/45a88c/nivethjunnithan" width="500" alt="GitHub contribution calendar" /> | <img src="https://streak-stats.demolab.com?user=nivethjunnithan&amp;theme=dark&amp;hide_border=true&amp;background=111B2B&amp;ring=AFF0D7&amp;fire=AFF0D7&amp;currStreakLabel=AFF0D7" width="390" alt="Total contributions, current streak, and longest streak" /> |
+<p>
+<img src="https://ghchart.rshah.org/45a88c/nivethjunnithan" width="725" alt="GitHub contribution calendar" />
+</p>
 
-| View | What it shows |
-| :-- | :-- |
-| [![GitHub repositories](assets/profile-icons/activity.svg)](https://github.com/nivethjunnithan?tab=repositories) | Browse public repositories |
-| [![Contribution activity](assets/profile-icons/calendar.svg)](https://github.com/nivethjunnithan?tab=overview) | See the official GitHub contribution history |
-| [![Commits by Niveth](assets/profile-icons/commits.svg)](https://github.com/search?q=author%3Anivethjunnithan&type=commits) | See authored commits |
-| [![Pull requests by Niveth](assets/profile-icons/prs.svg)](https://github.com/search?q=author%3Anivethjunnithan&type=pullrequests) | Browse authored pull requests |
-| [![Issues by Niveth](assets/profile-icons/issues.svg)](https://github.com/search?q=author%3Anivethjunnithan&type=issues) | Browse opened issues |
+<p>
+<img src="https://streak-stats.demolab.com?user=nivethjunnithan&amp;theme=dark&amp;hide_border=true&amp;background=111B2B&amp;ring=AFF0D7&amp;fire=AFF0D7&amp;currStreakLabel=AFF0D7" width="460" alt="Total contributions, current streak, and longest streak" />
+</p>
+
+<p>
+<a href="https://github.com/nivethjunnithan?tab=repositories"><img src="assets/profile-icons/activity.svg" alt="GitHub repositories" width="124" /></a>
+<a href="https://github.com/nivethjunnithan?tab=overview"><img src="assets/profile-icons/calendar.svg" alt="Contribution activity" width="124" /></a>
+<a href="https://github.com/search?q=author%3Anivethjunnithan&amp;type=commits"><img src="assets/profile-icons/commits.svg" alt="Commits by Niveth" width="124" /></a>
+<a href="https://github.com/search?q=author%3Anivethjunnithan&amp;type=pullrequests"><img src="assets/profile-icons/prs.svg" alt="Pull requests by Niveth" width="124" /></a>
+<a href="https://github.com/search?q=author%3Anivethjunnithan&amp;type=issues"><img src="assets/profile-icons/issues.svg" alt="Issues by Niveth" width="124" /></a>
+</p>
