@@ -1,10 +1,10 @@
-# Niveth J Unnithan
+<h1 align="center">Niveth J Unnithan&nbsp; <a href="https://nivethjunnithan.github.io/" title="Open the live portfolio"><img src="assets/profile-icons/repo-arrow.svg" width="24" height="24" alt="Open the live portfolio" /></a></h1>
 
-![Code to field: full-stack software and applied computer vision](assets/profile-workbench.svg)
+<p align="center"><img src="assets/profile-workbench.svg" width="920" alt="Code to field: full-stack software and applied computer vision" /></p>
 
-I build full-stack systems with React and Spring Boot, and fine-tune computer vision models for agriculture. My work runs from API contracts to pixel-level segmentation.
+<p align="center">I build full-stack systems with React and Spring Boot, and fine-tune computer vision models for agriculture.<br />My work runs from API contracts to pixel-level segmentation.</p>
 
-<p>
+<p align="center">
 <a href="https://nivethjunnithan.github.io/"><img src="assets/profile-icons/portfolio-icon.svg" alt="Live portfolio" width="36" height="36" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nivethjunnithan/"><img src="assets/profile-icons/linkedin-icon.svg" alt="LinkedIn profile" width="36" height="36" /></a>&nbsp;&nbsp;<a href="mailto:nivethunnithan@gmail.com"><img src="assets/profile-icons/email-icon.svg" alt="Email Niveth" width="36" height="36" /></a>&nbsp;&nbsp;<a href="https://instagram.com/_niveth.j.unnithan_"><img src="assets/profile-icons/instagram-icon.svg" alt="Instagram profile" width="36" height="36" /></a>&nbsp;&nbsp;<a href="https://twitter.com/nivethjunnithan"><img src="assets/profile-icons/x-icon.svg" alt="X / Twitter profile" width="36" height="36" /></a>
 </p>
 
