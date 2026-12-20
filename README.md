@@ -26,11 +26,6 @@ A city, a few dates, and a shortlist of interests go in. Out comes a day-by-day 
 
 Small browser experiments in plain JavaScript. No framework between a keystroke and a game coming to life.
 
-## Field notebook · Cattle Vision <a href="https://github.com/nivethjunnithan/cow-calf-detection-segmentation"><img src="assets/profile-icons/repo-arrow.svg" width="18" height="18" alt="Cow and calf detection and segmentation source code" /></a>
-
-**Label → Detect → Segment**  
-Label Studio gives the frames names. Fine-tuned YOLO11 draws the boxes. SAM 2 takes it down to the pixel.
-
 ## The workbench · technologies and tools
 
 Tools change with the problem: a UI that needs to respond, an API that needs to hold up, or a frame that needs to tell me more.
