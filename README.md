@@ -2,46 +2,48 @@
 
 ![Code to field: full-stack software and applied computer vision](assets/profile-workbench.svg)
 
-I build for the browser and teach cameras what to notice in the field. Away from the screen, give me a dog-eared book, a poem worth reading twice, music on repeat, and ninety minutes of FC Barcelona.
+I build for the browser and teach cameras what to notice in the field. My off-screen stack: dog-eared books, poetry worth a second pass, music on repeat, and ninety minutes of FC Barcelona.
 
 <p>
-<a href="https://nivethjunnithan.github.io/"><img src="assets/profile-icons/portfolio.svg" alt="Live portfolio" width="132" /></a>
-<a href="https://www.linkedin.com/in/nivethjunnithan/"><img src="assets/profile-icons/linkedin.svg" alt="LinkedIn profile" width="132" /></a>
-<a href="mailto:nivethunnithan@gmail.com"><img src="assets/profile-icons/email.svg" alt="Email Niveth" width="132" /></a>
-<a href="https://instagram.com/_niveth.j.unnithan_"><img src="assets/profile-icons/instagram.svg" alt="Instagram profile" width="132" /></a>
-<a href="https://twitter.com/nivethjunnithan"><img src="assets/profile-icons/x.svg" alt="X / Twitter profile" width="132" /></a>
+<a href="https://nivethjunnithan.github.io/"><img src="assets/profile-icons/portfolio-brand.svg" alt="Live portfolio" width="132" /></a>
+<a href="https://www.linkedin.com/in/nivethjunnithan/"><img src="assets/profile-icons/linkedin-brand.svg" alt="LinkedIn profile" width="132" /></a>
+<a href="mailto:nivethunnithan@gmail.com"><img src="assets/profile-icons/email-brand.svg" alt="Email Niveth" width="132" /></a>
+<a href="https://instagram.com/_niveth.j.unnithan_"><img src="assets/profile-icons/instagram-brand.svg" alt="Instagram profile" width="132" /></a>
+<a href="https://twitter.com/nivethjunnithan"><img src="assets/profile-icons/x-brand.svg" alt="X / Twitter profile" width="132" /></a>
 </p>
 
-## Projects
+## Things I build
 
 ### Cattle Vision
-YOLO11 detection and SAM 2 segmentation for cows and calves in barn footage.
+A barn camera sees a blur of movement. YOLO11 finds the cows and calves; SAM 2 traces where each one ends.
 
 <a href="https://github.com/nivethjunnithan/cattle-vision-finetuning"><img src="assets/profile-icons/repo.svg" alt="Cattle Vision source code" width="92" /></a>
 
 ### Plant Doctor
-Leaf disease classification with Python, OpenCV, and Keras in a Flask app.
+A leaf is the input. OpenCV prepares the image, Keras predicts the disease class, and Flask brings the result to the browser.
 
 <a href="https://github.com/nivethjunnithan/Plant-Doctor"><img src="assets/profile-icons/repo.svg" alt="Plant Doctor source code" width="92" /></a>
 
 ### Nexo
-A browser trip planner for day-by-day itineraries, weather, and maps.
+A city, a few dates, and a shortlist of interests go in. Out comes a day-by-day route, with maps and weather to keep it grounded.
 
 <a href="https://github.com/nivethjunnithan/nexo-prototype"><img src="assets/profile-icons/repo.svg" alt="Nexo source code" width="92" /></a>
 
 ### Vanilla JS Playground
-Small games and browser apps without a framework.
+Small browser experiments in plain JavaScript. No framework between a keystroke and a game coming to life.
 
 <a href="https://github.com/nivethjunnithan/Javascript-Applications"><img src="assets/profile-icons/repo.svg" alt="Vanilla JS Playground source code" width="92" /></a>
 
 ## Field notebook · Cattle Vision
 
 **Label → Detect → Segment**  
-I label barn-camera frames in Label Studio, fine-tune YOLO11 to find cows and calves, and use SAM 2 to trace each animal in pixels.
+Label Studio gives the frames names. Fine-tuned YOLO11 draws the boxes. SAM 2 takes it down to the pixel.
 
 <a href="https://github.com/nivethjunnithan/cow-calf-detection-segmentation"><img src="assets/profile-icons/repo.svg" alt="Cow and calf detection and segmentation source code" width="92" /></a>
 
-## Technologies and tools
+## The workbench · technologies and tools
+
+Tools change with the problem: a UI that needs to respond, an API that needs to hold up, or a frame that needs to tell me more.
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-222831?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-222831?style=flat-square&logo=redux&logoColor=A084EF) ![JavaScript](https://img.shields.io/badge/JavaScript-222831?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-222831?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-222831?style=flat-square&logo=css&logoColor=663399) ![Bootstrap](https://img.shields.io/badge/Bootstrap-222831?style=flat-square&logo=bootstrap&logoColor=7952B3)
@@ -60,17 +62,18 @@ I label barn-camera frames in Label Studio, fine-tune YOLO11 to find cows and ca
 
 ## GitHub activity
 
+The commit log is the workshop floor: small fixes, bigger builds, and experiments taking shape.
+
 <p>
-<img src="https://github-stats-extended.vercel.app/api?username=nivethjunnithan&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa" width="390" alt="GitHub stats for nivethjunnithan" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nivethjunnithan&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=android_kernel_xiaomi_msm8953,coursera-university-of-washington&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa" width="325" alt="Most-used languages across public repositories" />
+<img src="https://github-stats-extended.vercel.app/api?username=nivethjunnithan&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa&amp;card_width=360" width="360" height="195" alt="GitHub activity overview" /><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nivethjunnithan&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=android_kernel_xiaomi_msm8953,coursera-university-of-washington&amp;hide_border=true&amp;bg_color=111b2b&amp;title_color=aff0d7&amp;icon_color=aff0d7&amp;text_color=eaf1fa&amp;card_width=360" width="360" height="195" alt="Most-used languages across public repositories" />
 </p>
 
 <p>
-<img src="https://ghchart.rshah.org/45a88c/nivethjunnithan" width="725" alt="GitHub contribution calendar" />
+<img src="https://ghchart.rshah.org/45a88c/nivethjunnithan" width="720" alt="GitHub contribution calendar" />
 </p>
 
 <p>
-<img src="https://streak-stats.demolab.com?user=nivethjunnithan&amp;theme=dark&amp;hide_border=true&amp;background=111B2B&amp;ring=AFF0D7&amp;fire=AFF0D7&amp;currStreakLabel=AFF0D7" width="460" alt="Total contributions, current streak, and longest streak" />
+<img src="https://streak-stats.demolab.com?user=nivethjunnithan&amp;theme=dark&amp;hide_border=true&amp;background=111B2B&amp;ring=AFF0D7&amp;fire=AFF0D7&amp;currStreakLabel=AFF0D7&amp;card_width=720" width="720" alt="Total contributions, current streak, and longest streak" />
 </p>
 
 <p>

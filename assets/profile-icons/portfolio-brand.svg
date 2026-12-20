@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="38" viewBox="0 0 141 38">
+<title>Portfolio</title><defs><linearGradient id="badge-bg"><stop stop-color="#b1f1dc"/><stop offset="1" stop-color="#b5c8ff"/></linearGradient></defs><rect x="0" y="0" rx="8" width="141" height="38" fill="url(#badge-bg)"/>
+<g fill="none" stroke="#d7dee8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="p"><stop stop-color="#b1f1dc"/><stop offset="1" stop-color="#b5c8ff"/></linearGradient></defs><rect x="17" y="12" width="17" height="13" rx="2" stroke="#15293b"/><path d="M17 16h17m-11 5h5" stroke="#15293b"/></g>
+<text x="44" y="24" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#15293b">Portfolio</text>
+</svg>
