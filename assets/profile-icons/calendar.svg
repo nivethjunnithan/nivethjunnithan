@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="38" viewBox="0 0 141 38">
+<title>Activity</title><rect x=".5" y=".5" rx="8" width="140" height="37" fill="#182c25" stroke="#518472"/>
+<g fill="none" stroke="#b5f2d9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="17.5" y="12" width="17" height="15" rx="2"/><path d="M17.5 17h17M22 10v4m8-4v4m-9 7h3m4 0h3m-10 3h3"/></g>
+<text x="44" y="24" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ddf8eb">Activity</text>
+</svg>
